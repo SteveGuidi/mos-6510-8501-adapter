@@ -2,7 +2,7 @@
 <img src="images/module-assembled.jpg" width="700">
 
 ## Overview
-This module implements the 6510 to 8501 CPU adapter for the Commodore 264-series of computers, designed by Andrew Challis (it also works with an 8500 and 7501 CPU too).  Please review Andrew's website: [HackJunk.com](https://hackjunk.com/2017/06/23/commodore-16-plus-4-8501-to-6510-cpu-conversion/) for a design overview and limitations of the adapter.
+This module implements the 6510 to 8501 CPU adapter for the Commodore 264-series of computers, designed by Andrew Challis (it also works with an 8500 CPU or adapting to a 7501 CPU too).  Please review Andrew's website: [HackJunk.com](https://hackjunk.com/2017/06/23/commodore-16-plus-4-8501-to-6510-cpu-conversion/) for a design overview and limitations of the adapter.
 
 The idea for producing this PCB came in late 2019 after watching a [video by Adrian Black](https://youtu.be/xRNb7NjgWTo).  In the video, Adrian demonstrates the assembly of an adapter by soldering headers and wires to a 6510 CPU.  I was in the process of troubleshooting my Commodore 16 and needed a CPU replacement for testing, but only had one 6510 and thus needed a more modular solution than the one presented.
 
