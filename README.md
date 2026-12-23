@@ -4,11 +4,11 @@
 ## Overview
 This module implements the 6510 to 8501 CPU adapter for the Commodore 264-series of computers, designed by Andrew Challis (it also works with an 8500 and 7501 CPU too).  Please review Andrew's website: [HackJunk.com](https://hackjunk.com/2017/06/23/commodore-16-plus-4-8501-to-6510-cpu-conversion/) for a design overview and limitations of the adapter.
 
-The idea for producing this PCB came in late 2019 after watching a [video by Adrian Black](https://youtu.be/xRNb7NjgWTo).  In the video, Adrian demonstrates the assembly of an adapter by soldering headers and wires to a 6510 CPU.  I was in the process of troubleshooting my C16 and needed a CPU replacement for testing, but only had one 6510 and thus needed a more modular solution than the one presented.
+The idea for producing this PCB came in late 2019 after watching a [video by Adrian Black](https://youtu.be/xRNb7NjgWTo).  In the video, Adrian demonstrates the assembly of an adapter by soldering headers and wires to a 6510 CPU.  I was in the process of troubleshooting my Commodore 16 and needed a CPU replacement for testing, but only had one 6510 and thus needed a more modular solution than the one presented.
 
-The PCB design for the given module has a form factor that is designed for the Commodore 16 computer.  It is unlikely to fit in the Commodore 116 or Plus/4 as the keyboard rests very close to the system board and will likely make contact with the adapter.  Furthermore, the PCB includes pins for controlling the datasette motor and accessing the address lines A14 and A15, the latter of which is helpful for those modifying their C16 to support 64KB of RAM.
+The PCB design for the given module has a form factor that is designed for the Commodore 16 computer.  It is unlikely to fit in the Commodore 116 or Plus/4 as the keyboard rests very close to the system board and will likely make contact with the adapter.  Furthermore, the PCB includes pins for controlling the datasette motor and accessing the address lines A14 and A15, the latter of which is helpful for those modifying their Commodore 16 to support 64KB of RAM.
 
-This repo contains the module schematics, bill of materials, and gerber files so that you can make your own hardware.  If you'd like to purchase a fully assembled kit for the C16 or Plus/4, please visit [Andrew Challis' store on eBay](https://www.ebay.co.uk/usr/hackjunkcom).
+This repo contains the module schematics, bill of materials, and gerber files so that you can make your own hardware.  If you'd like to purchase a fully assembled kit for the Commodore 16 or Plus/4, please visit [Andrew Challis' store on eBay](https://www.ebay.co.uk/usr/hackjunkcom).
 
 ## Assembly and Usage
 Assembly of the adapter module is straightforward: install the 1x20 pin headers and DIP-40 socket in an alternating order (they overlap), then optionally install any 1x2 pin header or cable connector in the utility footprints.  See photos for more details.
