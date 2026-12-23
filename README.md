@@ -11,7 +11,7 @@ The PCB design for the given module has a form factor that is designed for the C
 This repo contains the module schematics, bill of materials, and gerber files so that you can make your own hardware.  If you'd like to purchase a fully assembled kit for the Commodore 16 or Plus/4, please visit [Andrew Challis' store on eBay](https://www.ebay.co.uk/usr/hackjunkcom).
 
 ## Assembly and Usage
-Assembly of the adapter module is straightforward: install the 1x20 pin headers and DIP-40 socket in an alternating order (they overlap), then optionally install any 1x2 pin header or cable connector in the utility footprints.  See photos for more details.
+Assembly of the adapter module is straightforward: install the 1x20 pin headers and DIP-40 socket in an alternating order (they overlap), then optionally install any 1x2 pin header or cable connector in the utility footprints.  See [photos](images/) for more details.
 
 As noted on [Andrew's website](https://hackjunk.com/2017/06/23/commodore-16-plus-4-8501-to-6510-cpu-conversion/), the two main drawbacks to using this adapter are:
 - The need for a custom kernal ROM that understands the remapped I/O pins.
